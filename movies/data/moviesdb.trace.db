@@ -1,0 +1,10 @@
+2026-04-26 14:22:40.774257+03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "[*]PASSWORD"; expected "PREPARE"; SQL statement:
+PASSWORD [42001-240]
+2026-04-26 14:22:58.582800+03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PASSWORD" not found; SQL statement:
+select * from
+PASSWORD [42102-240]
+2026-04-26 14:24:05.186392+03:00 jdbc[14]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "SELECT * FROM FAVORITES MOVIES [*]REVIEWS"; SQL statement:
+SELECT * FROM FAVORITES MOVIES REVIEWS [42000-240]
